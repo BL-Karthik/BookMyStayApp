@@ -30,7 +30,11 @@ public class Main {
                 if (isFlag.equals("no"))
                     break;
         }
-       System.out.println(roomInventory.display());
+        System.out.println(roomInventory.display());
+        System.out.println("enter the room to search");
+        String searchRoom=scanner.nextLine();
+        System.out.println(roomInventory.findRoom(searchRoom));
+
 
     }
 }
